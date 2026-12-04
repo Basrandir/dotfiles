@@ -1,4 +1,4 @@
-(define-module (basrandir home)
+(define-module (basrandir home home)
   #:use-module (basrandir home packages)
   #:use-module (basrandir services pipewire)
   #:use-module (gnu home)

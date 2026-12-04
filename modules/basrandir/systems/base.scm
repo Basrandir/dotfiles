@@ -101,7 +101,7 @@
 		  (comment "Bassam Saeed")
 		  (group "users")
 		  (supplementary-groups '("wheel" "netdev" "lp" "libvirt" "kvm"
-					  "input" "uinput" "audio" "video")))
+					  "input" "uinput" "audio" "video" "cgroup")))
 		 %base-user-accounts))
 
     (groups (cons* (user-group
