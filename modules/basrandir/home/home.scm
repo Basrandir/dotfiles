@@ -53,6 +53,18 @@
 			home-files-service-type
 			(list `(".config/sxhkd/sxhkdrc"
 				,(local-file "../../../files/sxhkd/sxhkdrc"))))
+	(simple-service 'niri-config
+			home-xdg-configuration-files-service-type
+			(let ((common (local-file "../../../files/niri/config.kdl")))
+			  (list `("niri/config.kdl"
+				  ,(if (string=? (gethostname) "polaris")
+				       (mixed-text-file
+					"config.kdl"
+					"include \"" common "\"\n"
+					"include \""
+					(local-file "../../../files/niri/polaris-outputs.kdl")
+					"\"\n")
+				       common)))))
 	;; BSPWM and River configs need to be executable. Need to find
 	;; a way to accomplish that using Guix (home)
 	;; (simple-service 'bspwm-config

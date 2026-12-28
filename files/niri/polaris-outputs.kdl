@@ -1,0 +1,10 @@
+// Monitor layout for polaris.
+output "DP-1" {
+    mode "3840x2160@143.999"
+    position x=0 y=0
+}
+
+output "HDMI-A-2" {
+    mode "1920x1080@165.003"
+    position x=1920 y=-1080
+}
