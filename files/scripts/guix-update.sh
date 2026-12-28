@@ -35,7 +35,7 @@ reconfigure_system() {
     sudo guix system -L "$DOTFILES_DIR/modules" reconfigure "$SYSTEM_CONFIG"
 }
 
-if [[ $# -eq 0 || $1 == --help || $1 == -h ]]; then
+if [[ $# -eq 0 || $1 == --help ]]; then
     grep '^# ' "$0" | sed 's/^# //'
     exit 0
 fi
